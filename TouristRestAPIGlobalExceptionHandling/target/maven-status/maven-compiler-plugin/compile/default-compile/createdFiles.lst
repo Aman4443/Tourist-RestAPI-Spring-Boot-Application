@@ -1,0 +1,9 @@
+com\telusko\TouristRestAPI\advice\ErrorDetails.class
+com\telusko\TouristRestAPI\rest\TouristRestController.class
+com\telusko\TouristRestAPI\advice\TouristErrorController.class
+com\telusko\TouristRestAPI\service\ITouristService.class
+com\telusko\TouristRestAPI\exception\TouristNotFoundException.class
+com\telusko\TouristRestAPI\service\TouristService.class
+com\telusko\TouristRestAPI\repo\ITouristRepo.class
+com\telusko\TouristRestAPI\TouristRestApiApplication.class
+com\telusko\TouristRestAPI\model\Tourist.class
